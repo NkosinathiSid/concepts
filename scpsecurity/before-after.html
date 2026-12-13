@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SCP Security: website review and concept | Hack IT Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;750&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14181f;--muted:#5d6673;--line:#dfe3e8;--bg:#ffffff;--soft:#f3f5f8;--bad:#b42318;--good:#1e6b3a;--accent:#13234b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Public Sans",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1100px,92vw);margin:0 auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px;color:var(--muted)}
+header b{color:var(--ink)}
+.intro{padding:72px 0 40px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:0 0 18px;font-weight:750;letter-spacing:-.02em;max-width:20ch}
+.intro p{max-width:62ch;color:var(--muted);margin:0 0 26px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:4px}
+.issues{list-style:none;margin:0 auto;padding:0}
+.issue{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;padding:48px 0;border-top:1px solid var(--line);align-items:start}
+.issue figure{margin:0}
+.issue img{width:100%;max-height:440px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line);border-radius:4px}
+.issue figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.issue h2{font-size:26px;line-height:1.2;margin:0 0 14px;font-weight:750}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:3px;margin-bottom:12px}
+.tag.now{background:#fdecea;color:var(--bad)}
+.fix{margin-top:18px;padding:16px 18px;background:var(--soft);border-left:4px solid var(--good)}
+.fix b{color:var(--good)}
+.issue p{margin:0}
+.noshot{background:var(--soft);border:1px dashed #b9c1cb;border-radius:4px;padding:28px;font-size:16px;color:var(--muted)}
+.noshot code{display:block;margin-top:10px;font-size:15px;color:var(--bad);word-break:break-all}
+.plan{background:var(--soft);padding:64px 0;margin-top:24px}
+.plan h2{font-size:32px;margin:0 0 24px}
+.plan ol{margin:0;padding-left:22px;max-width:70ch}
+.plan li{margin-bottom:12px}
+.plan .btn{margin-top:20px}
+footer{padding:28px 0;font-size:15px;color:var(--muted)}
+@media (max-width:860px){.issue{grid-template-columns:1fr;gap:20px}.intro{padding:48px 0 24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span>Prepared for <b>SCP Security</b></span><span><b>Hack IT Solutions</b></span></div></header>
+<main>
+<section class="intro wrap">
+<h1>Turn your arrest news into new sign-ups</h1>
+<p>SCP Security already does what most security companies don't online: it publishes prices, posts arrests and lets people sign up. The layout is letting that down. Below is what we found on 13 December 2026, and how the concept fixes each point.</p>
+<a class="btn" href="index.html">Open the concept site</a>
+</section>
+<ol class="issues wrap">
+<li class="issue">
+<figure><img src="img/before-home.jpg" alt="SCP Security homepage with cut-off headline and overlapping menu" loading="lazy"><figcaption>Homepage in an 800 px wide window (small laptop or tablet).</figcaption></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>The headline is cut off and the menu overlaps the logo</h2>
+<p>At this width the main headline loses its first letters ("UR CLIENTS / RE OUR FAMILY"), the social icons sit on top of the text, and the menu words Home, About and Services are printed over the logos.</p>
+<div class="fix"><b>In the concept:</b> a layout that adjusts properly from phone to desktop, with the emergency number always visible in the header.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">Where a new client has to look to see if you cover them:<code>Read the news → guess from suburb names → phone the office</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>No way to check coverage before signing up</h2>
+<p>Visitors can see prices and a Sign Up button, but not whether SCP covers their suburb. Many will phone a competitor whose site answers that question.</p>
+<div class="fix"><b>In the concept:</b> a "Do we cover your area?" checker at the top of the homepage that leads straight to the right package.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">Found in the site&#x27;s code and footer:<code>Site name: &quot;SCP SECURITY V4White&quot; · Footer: © 2021 · Services and Partners links → homepage</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Template leftovers and dead links</h2>
+<p>When the site is shared on WhatsApp or Facebook, the preview can show the template name "SCP SECURITY V4White". The footer still says 2021, and two footer links lead back to the homepage.</p>
+<div class="fix"><b>In the concept:</b> correct share previews with your logo, a current footer and working links to every service page.</div>
+</div>
+</li>
+</ol>
+<section class="plan"><div class="wrap">
+<h2>What the new site would include</h2>
+<ol><li>A coverage checker by suburb and estate, connected to your real coverage list.</li><li>Online sign-up for home and business packages, with debit-order details captured securely.</li><li>A page per suburb you cover (Northcliff, Roosevelt Park, Waterval Estate and others) so local Google searches find SCP.</li><li>Your arrest news kept as a live feed on the homepage, and shared to the suburb groups.</li><li>A layout that works at every screen size, with the 24-hour number always one tap away.</li></ol>
+<a class="btn" href="index.html">Open the concept site</a>
+</div></section>
+</main>
+<footer><div class="wrap">Screenshots taken on 13 December 2026 from scpsecurity.co.za. Prepared by Nkosinathi Sidogi, Hack IT Solutions · nkosinathi@hackitsolutions.co.za · hackitsolutions.co.za</div></footer>
+</body>
+</html>
