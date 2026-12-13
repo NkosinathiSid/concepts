@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>King Civil Engineering Contractors: website review and concept | Hack IT Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;750&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14181f;--muted:#5d6673;--line:#dfe3e8;--bg:#ffffff;--soft:#f3f5f8;--bad:#b42318;--good:#1e6b3a;--accent:#1b4b9b}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Public Sans",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1100px,92vw);margin:0 auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px;color:var(--muted)}
+header b{color:var(--ink)}
+.intro{padding:72px 0 40px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:0 0 18px;font-weight:750;letter-spacing:-.02em;max-width:20ch}
+.intro p{max-width:62ch;color:var(--muted);margin:0 0 26px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:4px}
+.issues{list-style:none;margin:0 auto;padding:0}
+.issue{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;padding:48px 0;border-top:1px solid var(--line);align-items:start}
+.issue figure{margin:0}
+.issue img{width:100%;max-height:440px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line);border-radius:4px}
+.issue figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.issue h2{font-size:26px;line-height:1.2;margin:0 0 14px;font-weight:750}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:3px;margin-bottom:12px}
+.tag.now{background:#fdecea;color:var(--bad)}
+.fix{margin-top:18px;padding:16px 18px;background:var(--soft);border-left:4px solid var(--good)}
+.fix b{color:var(--good)}
+.issue p{margin:0}
+.noshot{background:var(--soft);border:1px dashed #b9c1cb;border-radius:4px;padding:28px;font-size:16px;color:var(--muted)}
+.noshot code{display:block;margin-top:10px;font-size:15px;color:var(--bad);word-break:break-all}
+.plan{background:var(--soft);padding:64px 0;margin-top:24px}
+.plan h2{font-size:32px;margin:0 0 24px}
+.plan ol{margin:0;padding-left:22px;max-width:70ch}
+.plan li{margin-bottom:12px}
+.plan .btn{margin-top:20px}
+footer{padding:28px 0;font-size:15px;color:var(--muted)}
+@media (max-width:860px){.issue{grid-template-columns:1fr;gap:20px}.intro{padding:48px 0 24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span>Prepared for <b>King Civil Engineering Contractors</b></span><span><b>Hack IT Solutions</b></span></div></header>
+<main>
+<section class="intro wrap">
+<h1>Your website should look like a Grade 9CE contractor</h1>
+<p>King Civil has 40+ years of track record, 260+ projects and clients like Johannesburg Water and Glencore, and excellent site photography. The current website, built in 2018, hides all of that behind broken code, a slow slider and project pages that no longer exist. Below is what we found on 13 December 2026, and how the concept fixes each point.</p>
+<a class="btn" href="index.html">Open the concept site</a>
+</section>
+<ol class="issues wrap">
+<li class="issue">
+<figure><img src="img/before-hero.jpg" alt="King Civil homepage with form code visible" loading="lazy"><figcaption>Homepage, desktop. Bottom right of the banner.</figcaption></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>The enquiry form shows as raw code</h2>
+<p>Instead of a contact form, the homepage banner displays the text <code>[contact-form-7 id="807"]</code>. The form plugin is no longer working, so anyone trying to send an enquiry from the homepage can't.</p>
+<div class="fix"><b>In the concept:</b> a working enquiry form at the bottom of every page, asking for the type of work so it reaches the right person.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">What visitors get when they click any project on kingcivil.co.za/projects/ (13 of 13 tested):<code>404. We are sorry, the page you want isn&#x27;t here anymore.</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Every project link leads to an error page</h2>
+<p>The Projects page lists clients like Standard Bank, Glencore and Johannesburg Water, but each link opens a "page not found" error. The work that wins King Civil its next tender can't be seen.</p>
+<div class="fix"><b>In the concept:</b> a project gallery built from King Civil's own site photos, filterable by water, roads, concrete and earthworks, with a page per project.</div>
+</div>
+</li>
+<li class="issue">
+<figure><img src="img/before-loading.jpg" alt="King Civil homepage still loading" loading="lazy"><figcaption>Homepage after 8 seconds: banner still loading.</figcaption></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>The homepage opens on a blank, loading screen</h2>
+<p>The 2018 slider plugin takes several seconds to show anything. Procurement officers and engineers often check a contractor on their phone between meetings, and a blank screen makes them leave.</p>
+<div class="fix"><b>In the concept:</b> a fast, single hero image with your grading, history and key figures visible immediately.</div>
+</div>
+</li>
+<li class="issue">
+<figure><img src="img/before-mobile.jpg" alt="King Civil homepage on a phone" loading="lazy"><figcaption>Homepage on a phone (375 px wide).</figcaption></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>On phones, the key line is unreadable</h2>
+<p>The line "We are engineering contractors established in 1982 based in Muldersdrift" shrinks to a size nobody can read on a phone.</p>
+<div class="fix"><b>In the concept:</b> a layout designed for phones first, with the same information readable at every size.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">Leftover text from the website template, at the bottom of the homepage:<code>only 60$, buy on  →  Purchase Enormous</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Leftover template advertising</h2>
+<p>A link advertising the $60 theme the site was built with is still on the page. Footer links point to the hosting server's address (kingcivil.co.za.dedi1115.jnb1.host-h.net) instead of your domain, and the footer still says © 2018.</p>
+<div class="fix"><b>In the concept:</b> clean code with no template leftovers, correct links and a current footer.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">Software versions found on the site:<code>WordPress 4.9.26 · Slider Revolution 5.4.6 · WPBakery</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Software that has missed years of security updates</h2>
+<p>The site runs WordPress 4.9 (2018). Plugins of that age have known security holes, which puts the site and your company's name at risk.</p>
+<div class="fix"><b>In the concept:</b> current, maintained software with backups and monthly updates.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">How projects are listed now:<code>EKURHULENI METROPOLITAN MUNICIPALITY (×3) · JOHANNESBURG WATER (PTY) LTD (×3)</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Projects don&#x27;t show what you built</h2>
+<p>Projects are listed by client name only, with no project name, scope, value or photos. Testimonials repeat three times in a row.</p>
+<div class="fix"><b>In the concept:</b> a project record with client, project, discipline and status, filterable, with a page per project.</div>
+</div>
+</li>
+</ol>
+<section class="plan"><div class="wrap">
+<h2>What the new site would include</h2>
+<ol><li>A fast homepage with your CIDB grading, history and key figures in the first screen.</li><li>A tender pack page: company profile, CIDB and B-BBEE certificates, SHE policy and key personnel, always current and one click to download.</li><li>A project record with a page per project: scope, value, duration and site photos.</li><li>Service pages for all eleven disciplines, so King Civil appears in Google searches for that work.</li><li>A working enquiry form, secure hosting, monthly updates and backups.</li></ol>
+<a class="btn" href="index.html">Open the concept site</a>
+</div></section>
+</main>
+<footer><div class="wrap">Screenshots taken on 13 December 2026 from kingcivil.co.za. Prepared by Nkosinathi Sidogi, Hack IT Solutions · nkosinathi@hackitsolutions.co.za · hackitsolutions.co.za</div></footer>
+</body>
+</html>

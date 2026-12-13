@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Civil Engineering Contractors | Grade 9CE civil contractor, Gauteng</title>
+<meta name="description" content="CIDB 9CE / 8GB civil engineering contractor based in Muldersdrift since 1982. Water, roads, concrete, pipelines, landfill and dam projects across Southern Africa.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#081a2e;--navy2:#0e2a47;--blue:#1b5bd1;--marker:#f5c518;--concrete:#e4e1da;--paper:#f6f5f2;--ink:#111a24;--muted:#5b6672;
+  --wide:"Archivo",Arial,sans-serif;--body:"Source Sans 3",Arial,sans-serif;
+  --U:"https://www.kingcivil.co.za/wp-content/uploads/";
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper)}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--marker);outline-offset:3px}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--wide);line-height:1;margin:0}
+h2{font-size:clamp(34px,5vw,64px);font-stretch:118%;font-weight:800;letter-spacing:-.02em}
+h3{font-size:22px;font-stretch:110%;font-weight:750}
+.concept{background:var(--marker);color:var(--navy);font-size:14px;text-align:center;padding:6px 12px;position:relative;z-index:40}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--wide);font-weight:700;font-stretch:110%;font-size:16px;text-decoration:none;padding:15px 22px;border:2px solid var(--marker);background:var(--marker);color:var(--navy);cursor:pointer}
+.btn.ghost{background:rgba(8,26,46,.35);color:#fff;border-color:rgba(255,255,255,.7);backdrop-filter:blur(6px)}
+.btn:hover{filter:brightness(1.06)}
+
+/* header: transparent over hero, solid after scroll */
+header.top{position:fixed;top:30px;left:0;right:0;z-index:30;color:#fff;transition:background .3s, top .3s}
+header.top.solid{background:rgba(8,26,46,.92);backdrop-filter:blur(10px);top:0;border-bottom:3px solid var(--marker)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo img{height:38px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:16px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{color:var(--marker)}
+.menu-toggle{display:none;background:none;border:2px solid #fff;color:#fff;padding:8px 14px;font:inherit;font-size:15px}
+
+/* HERO: crossfading site photos + blueprint grid that draws in */
+.hero{position:relative;min-height:100vh;min-height:100svh;color:#fff;overflow:hidden;background:var(--navy);display:flex;align-items:flex-end}
+.slides{position:absolute;inset:0}
+.slides div{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;animation:drift 18s ease-in-out infinite alternate}
+.slides div.on{opacity:1}
+@keyframes drift{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,26,46,.55) 0%,rgba(8,26,46,.15) 35%,rgba(8,26,46,.85) 85%)}
+.grid-ov{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.5}
+.grid-ov line{stroke:rgba(245,197,24,.35);stroke-width:1;stroke-dasharray:2000;stroke-dashoffset:2000;animation:draw 2.4s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .wrap{position:relative;z-index:3;padding:180px 0 56px;display:grid;grid-template-columns:1.55fr .8fr;gap:48px;align-items:end;width:min(1240px,92vw)}
+.hero h1{font-size:clamp(52px,8.4vw,128px);font-stretch:125%;font-weight:900;letter-spacing:-.035em;line-height:.92}
+.hero .lead{font-size:21px;max-width:40ch;margin:26px 0 30px;color:#e3e9f1}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+.slide-cap{position:absolute;z-index:3;right:4vw;top:130px;font-size:14px;color:#cbd6e4;display:flex;gap:12px;align-items:center}
+.dots{display:flex;gap:6px}
+.dots button{width:28px;height:4px;border:0;background:rgba(255,255,255,.35);cursor:pointer;padding:0}
+.dots button.on{background:var(--marker)}
+
+.titleblock{background:rgba(246,245,242,.96);color:var(--ink);border:2px solid var(--ink);font-size:15px}
+.titleblock .tb-head{display:flex;justify-content:space-between;border-bottom:2px solid var(--ink);padding:10px 14px;font-family:var(--wide);font-stretch:112%;font-weight:750}
+.titleblock dl{display:grid;grid-template-columns:1fr 1fr;margin:0}
+.titleblock dl div{padding:12px 14px;border-bottom:1px solid var(--ink)}
+.titleblock dl div:nth-child(odd){border-right:1px solid var(--ink)}
+.titleblock dt{color:var(--muted);font-size:13px}
+.titleblock dd{margin:2px 0 0;font-family:var(--wide);font-stretch:118%;font-weight:800;font-size:30px;line-height:1.1}
+.titleblock .tb-foot{padding:9px 14px;font-size:12.5px;color:var(--muted)}
+
+/* clients marquee */
+.clients{background:var(--navy);color:#9fb0c6;overflow:hidden;border-top:1px solid #1d3654}
+.track{display:flex;gap:56px;padding:22px 0;width:max-content;animation:scroll 40s linear infinite;font-family:var(--wide);font-stretch:112%;font-weight:700;font-size:18px;white-space:nowrap}
+.track span{color:#e5ebf3}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.sec-head{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end;margin-bottom:48px}
+.sec-head p{margin:0;color:var(--muted);max-width:52ch}
+
+/* discipline photo tiles (WBHO-style), horizontally scrollable */
+.disc{background:var(--paper)}
+.tiles{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,22%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4vw 18px;scrollbar-width:thin}
+.tile{position:relative;height:470px;scroll-snap-align:start;overflow:hidden;background:var(--navy);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease, filter .4s}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,46,0) 35%,rgba(8,26,46,.92) 100%);z-index:1}
+.tile .t{position:absolute;left:0;right:0;bottom:0;padding:22px;z-index:2}
+.tile .n{font-family:var(--wide);font-weight:800;font-size:14px;color:var(--marker)}
+.tile p{margin:8px 0 0;font-size:15px;color:#d7e0ea;max-height:0;overflow:hidden;transition:max-height .45s ease}
+.tile:hover img,.tile:focus-within img{transform:scale(1.07)}
+.tile:hover p,.tile:focus-within p{max-height:140px}
+.tile:focus-within{outline:3px solid var(--marker)}
+.scroll-hint{font-size:15px;color:var(--muted);margin:12px 4vw 0}
+
+/* full-bleed parallax band */
+.band{position:relative;height:72vh;min-height:420px;background:url("https://www.kingcivil.co.za/wp-content/uploads/New-Project-1-2.png") center/cover fixed;display:flex;align-items:center;color:#fff}
+.band::before{content:"";position:absolute;inset:0;background:rgba(8,26,46,.45)}
+.band blockquote{position:relative;margin:0 auto;width:min(1000px,88vw);font-family:var(--wide);font-stretch:112%;font-weight:700;font-size:clamp(26px,3.4vw,44px);line-height:1.15}
+.band cite{display:block;margin-top:18px;font-family:var(--body);font-style:normal;font-weight:400;font-size:17px;color:#d7e0ea}
+
+/* stats */
+.stats{background:var(--navy);color:#fff;padding:90px 0}
+.stats .row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #29466a}
+.stat{padding:30px 24px 0 0;border-right:1px solid #29466a}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:var(--wide);font-stretch:122%;font-weight:900;font-size:clamp(44px,5.4vw,78px);line-height:1;color:var(--marker)}
+.stat span{color:#b9c6d8;font-size:16px}
+.stats h2{margin-bottom:40px}
+
+/* project gallery with filter + lightbox */
+.work{background:#fff}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.filters button{font:inherit;font-size:15px;font-weight:600;padding:9px 18px;border:2px solid var(--ink);background:#fff;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:10px}
+.gallery button{position:relative;border:0;padding:0;cursor:zoom-in;overflow:hidden;background:var(--navy)}
+.gallery button.big{grid-column:span 2;grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery button:hover img{transform:scale(1.05)}
+.gallery .cap{position:absolute;left:0;bottom:0;right:0;padding:10px 12px;color:#fff;font-size:14px;text-align:left;background:linear-gradient(0deg,rgba(8,26,46,.85),transparent)}
+.gallery button[hidden]{display:none}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,14,26,.94);display:none;align-items:center;justify-content:center;padding:4vw}
+.lb.open{display:flex}
+.lb img{max-height:82vh;width:auto}
+.lb p{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:#d7e0ea}
+.lb button{position:absolute;top:20px;right:24px;font:inherit;font-size:16px;background:var(--marker);border:0;padding:10px 16px;cursor:pointer}
+.clients-table{margin-top:56px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-family:var(--wide);font-weight:700;font-size:14px;color:var(--muted);border-bottom:2px solid var(--ink);padding:10px 12px 10px 0}
+td{border-bottom:1px solid var(--concrete);padding:14px 12px 14px 0}
+td.tbc{color:var(--muted);font-style:italic}
+.status{display:inline-block;font-size:13px;padding:2px 10px;border:1.5px solid currentColor}
+.status.cur{color:#9a6a00;background:#fff5cf}.status.done{color:#1e6b3a;background:#e8f5ec}
+
+/* tender pack */
+.tender{position:relative;background:var(--navy2);color:#fff;overflow:hidden}
+.tender::before{content:"";position:absolute;inset:0;background:url("https://www.kingcivil.co.za/wp-content/uploads/New-Project-4.png") right center/contain no-repeat;opacity:.18}
+.tender .grid{position:relative;display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.tender p{color:#d4dbe6}
+.docs{list-style:none;margin:0;padding:0;border-top:1px solid #3a5577}
+.docs li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #3a5577}
+.docs small{display:block;color:#9fb0c6;font-size:14px}
+.docs a{font-family:var(--wide);font-weight:700;font-size:15px;color:var(--marker);text-decoration:none;border-bottom:2px solid var(--marker);white-space:nowrap}
+
+/* testimonials slider */
+.quotes .q{max-width:900px}
+.quotes blockquote{margin:0;font-family:var(--wide);font-stretch:108%;font-weight:600;font-size:clamp(22px,2.6vw,32px);line-height:1.3;min-height:6.5em}
+.quotes footer{margin-top:14px;font-size:16px;color:var(--muted)}
+.qnav{display:flex;gap:10px;margin-top:20px}
+.qnav button{font:inherit;width:48px;height:48px;border:2px solid var(--ink);background:#fff;cursor:pointer;font-size:20px}
+
+/* contact */
+.contact{position:relative;background:var(--concrete)}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{display:grid;gap:14px;background:#fff;padding:28px;border-top:6px solid var(--marker)}
+label{font-size:15px;font-weight:600}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:2px solid #c9c5bd;background:#fff;margin-top:6px}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none}
+textarea{min-height:110px}
+.sent{display:none;background:#e8f5ec;border:2px solid #1e6b3a;padding:14px;font-weight:600}
+.contact .img{margin-top:24px;height:260px;background:url("https://www.kingcivil.co.za/wp-content/uploads/New-Project-25.png") center/cover}
+footer.site{background:var(--navy);color:#9fb0c6;font-size:15px}
+footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:30px 0}
+
+@media (max-width:960px){
+  nav ul{display:none;position:absolute;top:78px;left:0;right:0;background:var(--navy);flex-direction:column;padding:16px 4vw 24px;gap:18px}
+  nav ul.open{display:flex}
+  .menu-toggle{display:block}
+  header .btn{display:none}
+  .hero .wrap,.tender .grid,.contact .grid,.sec-head{grid-template-columns:minmax(0,1fr);gap:32px}
+  .hero .wrap{padding:150px 0 40px}
+  .slide-cap{display:none}
+  .tiles{grid-auto-columns:78%}
+  .tile{height:400px}
+  .tile p{max-height:none}
+  .stats .row{grid-template-columns:1fr 1fr}
+  .stat{border-right:0;padding-bottom:24px}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+  .band{background-attachment:scroll;height:56vh}
+  section{padding:76px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .grid-ov line{stroke-dashoffset:0}
+  .band{background-attachment:scroll}
+}
+</style>
+</head>
+<body>
+<div class="concept">Design concept prepared by <strong>Hack IT Solutions</strong> for King Civil. Not the live website; forms and downloads are examples. Photos from kingcivil.co.za.</div>
+
+<header class="top" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="King Civil home"><img src="https://www.kingcivil.co.za/wp-content/uploads/logo_white.png" alt="King Civil Engineering Contractors"></a>
+    <nav aria-label="Main">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#disciplines">What we build</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#tender">Tender pack</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#contact">Discuss a project</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0" aria-label="Introduction">
+  <div class="slides" aria-hidden="true">
+    <div class="on" style="background-image:url('https://www.kingcivil.co.za/wp-content/uploads/New-Project-16.png')"></div>
+    <div style="background-image:url('https://www.kingcivil.co.za/wp-content/uploads/K221OFV5.png')"></div>
+    <div style="background-image:url('https://www.kingcivil.co.za/wp-content/uploads/New-Project-3-1.png')"></div>
+    <div style="background-image:url('https://www.kingcivil.co.za/wp-content/uploads/New-Project-1-2.png')"></div>
+  </div>
+  <svg class="grid-ov" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 100 100">
+    <line x1="0" y1="25" x2="100" y2="25" vector-effect="non-scaling-stroke"/><line x1="0" y1="50" x2="100" y2="50" vector-effect="non-scaling-stroke"/><line x1="0" y1="75" x2="100" y2="75" vector-effect="non-scaling-stroke"/>
+    <line x1="20" y1="0" x2="20" y2="100" vector-effect="non-scaling-stroke"/><line x1="40" y1="0" x2="40" y2="100" vector-effect="non-scaling-stroke"/><line x1="60" y1="0" x2="60" y2="100" vector-effect="non-scaling-stroke"/><line x1="80" y1="0" x2="80" y2="100" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <div class="slide-cap"><span id="capText">Pipeline installation</span><div class="dots" role="group" aria-label="Choose photo"></div></div>
+  <div class="wrap">
+    <div>
+      <h1>Civil works without a contract ceiling.</h1>
+      <p class="lead">Water, roads, concrete and environmental infrastructure for public and private clients across Southern Africa, from Muldersdrift since 1982.</p>
+      <div class="actions">
+        <a class="btn" href="#tender">Download the tender pack</a>
+        <a class="btn ghost" href="#work">See the work</a>
+      </div>
+    </div>
+    <aside class="titleblock" aria-label="Company record">
+      <div class="tb-head"><span>Company record</span><span>KCEC</span></div>
+      <dl>
+        <div><dt>CIDB grading</dt><dd>9CE · 8GB</dd></div>
+        <div><dt>Established</dt><dd>1982</dd></div>
+        <div><dt>B-BBEE</dt><dd>Level 1</dd></div>
+        <div><dt>Contract limit</dt><dd>None</dd></div>
+      </dl>
+      <div class="tb-foot">As stated by King Civil. Grade 9CE carries no limit on contract value.</div>
+    </aside>
+  </div>
+</section>
+
+<div class="clients" aria-label="Selected clients">
+  <div class="track">
+    <span>Johannesburg Water</span>·<span>City of Ekurhuleni</span>·<span>Johannesburg Roads Agency</span>·<span>Gauteng Roads &amp; Transport</span>·<span>Dept. of Public Works</span>·<span>Standard Bank</span>·<span>Glencore</span>·<span>Council for Geoscience</span>·
+    <span aria-hidden="true">Johannesburg Water</span>·<span aria-hidden="true">City of Ekurhuleni</span>·<span aria-hidden="true">Johannesburg Roads Agency</span>·<span aria-hidden="true">Gauteng Roads &amp; Transport</span>·<span aria-hidden="true">Dept. of Public Works</span>·<span aria-hidden="true">Standard Bank</span>·<span aria-hidden="true">Glencore</span>·<span aria-hidden="true">Council for Geoscience</span>·
+  </div>
+</div>
+
+<section class="disc" id="disciplines" style="padding-bottom:80px">
+  <div class="wrap sec-head">
+    <h2>Eleven disciplines. One accountable contractor.</h2>
+    <p>From design-and-build to specialist environmental work, delivered by professionally registered staff with our own certified plant and crews. Hover or tap a discipline.</p>
+  </div>
+  <div class="tiles" tabindex="0" aria-label="Disciplines, scroll sideways">
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-20.png" alt="Large-diameter pipeline in a trench"><div class="t"><span class="n">Water</span><h3>Pipelines &amp; reticulation</h3><p>Steel, HDPE, uPVC and concrete. Own certified butt-weld and electrofusion teams.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-24.png" alt="Concrete formwork for a reservoir wall"><div class="t"><span class="n">Concrete</span><h3>Major concrete works</h3><p>Reservoirs, bridges, water and wastewater plants, pre- and post-tensioned structures.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-21.png" alt="Grader working on a new road"><div class="t"><span class="n">Roads</span><h3>Roads &amp; stormwater</h3><p>National and provincial roads, traffic control centres, taxi ranks and township services.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-4.png" alt="Engineer reviewing drawings on site"><div class="t"><span class="n">Turnkey</span><h3>Design &amp; build</h3><p>Design, construction and project management from inception to handover.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-25.png" alt="Crew working in a service trench"><div class="t"><span class="n">Environmental</span><h3>Specialist environmental</h3><p>Dolomitic areas, sinkhole and wetland rehabilitation, hazardous material handling.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-1-4.jpg" alt="Excavated, lined basin"><div class="t"><span class="n">Water storage</span><h3>Earth dams &amp; linings</h3><p>Clay, bentonite and HDPE liners. Dam wall and spillway rehabilitation.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-2-3.png" alt="Earthmoving equipment on a landfill site"><div class="t"><span class="n">Waste</span><h3>Landfill sites</h3><p>HDPE linings, gas extraction and monitoring, landfill rehabilitation.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/K221OFV5.png" alt="Excavator on bulk earthworks"><div class="t"><span class="n">Earthworks</span><h3>Bulk earthworks</h3><p>Sports fields, terracing and sludge handling.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-1-3.png" alt="Upgraded facility entrance"><div class="t"><span class="n">Maintenance</span><h3>Repair &amp; maintenance</h3><p>Prisons, police stations and border posts.</p></div></article>
+    <article class="tile" tabindex="0"><img src="https://www.kingcivil.co.za/wp-content/uploads/New-Project-1-5.png" alt="Excavator breaking concrete"><div class="t"><span class="n">Demolition</span><h3>Demolition</h3><p>Existing concrete structures and buildings.</p></div></article>
+  </div>
+  <p class="scroll-hint">Scroll sideways for all disciplines.</p>
+</section>
+
+<section class="stats" aria-label="Track record">
+  <div class="wrap">
+    <h2>Four decades on site.</h2>
+    <div class="row">
+      <div class="stat"><b data-count="260" data-suffix="+">260+</b><span>projects completed</span></div>
+      <div class="stat"><b data-count="1.5" data-prefix="R" data-suffix="bn" data-dec="1">R1.5bn</b><span>contract value, last five years</span></div>
+      <div class="stat"><b data-count="300" data-suffix="+">300+</b><span>people employed</span></div>
+      <div class="stat"><b data-count="44">44</b><span>years since 1982</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" role="img" aria-label="Road works at night">
+  <blockquote>“The result was a masterpiece showcasing their attention to detail and quality workmanship.”<cite>SMEC, on the Diepsloot Reservoir for Johannesburg Water</cite></blockquote>
+</div>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>On site.</h2>
+      <p>Photos from King Civil's sites. In the full website every photo links to a project page with client, scope, value and duration.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="water">Water</button>
+      <button type="button" aria-pressed="false" data-f="roads">Roads</button>
+      <button type="button" aria-pressed="false" data-f="concrete">Concrete</button>
+      <button type="button" aria-pressed="false" data-f="earth">Earthworks</button>
+    </div>
+    <div class="gallery" id="gallery"></div>
+
+    <div class="clients-table">
+      <h3 style="margin-bottom:18px">Current and recent clients</h3>
+      <table>
+        <thead><tr><th>Client</th><th>Project</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Johannesburg Water</td><td>Diepsloot Reservoir</td><td><span class="status done">Completed</span></td></tr>
+          <tr><td>Standard Bank of South Africa</td><td class="tbc">Details from King Civil</td><td><span class="status cur">Current</span></td></tr>
+          <tr><td>Glencore Operations SA</td><td class="tbc">Details from King Civil</td><td><span class="status cur">Current</span></td></tr>
+          <tr><td>Gauteng Dept. of Roads &amp; Transport</td><td class="tbc">Details from King Civil</td><td><span class="status cur">Current</span></td></tr>
+          <tr><td>Johannesburg Roads Agency</td><td class="tbc">Details from King Civil</td><td><span class="status cur">Current</span></td></tr>
+          <tr><td>Council for Geoscience</td><td class="tbc">Details from King Civil</td><td><span class="status done">Completed</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="tender" id="tender">
+  <div class="wrap grid">
+    <div>
+      <h2>The tender pack, always current.</h2>
+      <p>Everything evaluation committees and consulting engineers ask for, one click away, so nobody has to email for a certificate again.</p>
+    </div>
+    <ul class="docs">
+      <li><span>Company profile<small>PDF, updated each financial year</small></span><a href="#tender">Download</a></li>
+      <li><span>CIDB registration certificate<small>9CE · 8GB</small></span><a href="#tender">Download</a></li>
+      <li><span>B-BBEE certificate<small>Level 1</small></span><a href="#tender">Download</a></li>
+      <li><span>Safety, health &amp; environment policy<small>Including safety record</small></span><a href="#tender">Download</a></li>
+      <li><span>Key personnel &amp; registrations<small>Professionally registered staff</small></span><a href="#tender">Download</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="quotes" aria-label="Testimonials">
+  <div class="wrap q">
+    <h2 style="margin-bottom:34px">What the engineers say.</h2>
+    <blockquote id="qText" aria-live="polite"></blockquote>
+    <footer id="qBy"></footer>
+    <div class="qnav"><button type="button" id="qPrev" aria-label="Previous testimonial">←</button><button type="button" id="qNext" aria-label="Next testimonial">→</button></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2>Let's talk about your project.</h2>
+      <p style="margin-top:22px">Portion 152 Rietfontein, Beyers Naude Drive, Muldersdrift, 1747<br><a href="tel:+27119572325">011 957 2325</a> · <a href="mailto:info@kingcivil.co.za">info@kingcivil.co.za</a></p>
+      <div class="img" role="img" aria-label="King Civil crew on site"></div>
+    </div>
+    <form id="enquiry" novalidate>
+      <label>Your name<input name="n" required autocomplete="name"></label>
+      <label>Organisation<input name="o" autocomplete="organization"></label>
+      <label>Email<input name="e" type="email" required autocomplete="email"></label>
+      <label>Type of work
+        <select name="t"><option>Water &amp; sewer pipelines</option><option>Concrete structures</option><option>Roads &amp; stormwater</option><option>Environmental</option><option>Landfill</option><option>Other</option></select>
+      </label>
+      <label>Project details<textarea name="d"></textarea></label>
+      <button class="btn" type="submit">Send enquiry</button>
+      <p class="sent" role="status">Enquiry sent. This is a concept, so nothing was actually sent.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button type="button" id="lbClose">Close</button><img id="lbImg" alt=""><p id="lbCap"></p></div>
+
+<footer class="site"><div class="wrap"><span>© King Civil Engineering Contractors (Pty) Ltd</span><span>Concept by Hack IT Solutions</span></div></footer>
+
+<script>
+const U="https://www.kingcivil.co.za/wp-content/uploads/";
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* header */
+const hdr=document.getElementById('hdr'),rib=document.querySelector('.concept');
+function hdrPos(){const solid=scrollY>60;hdr.classList.toggle('solid',solid);hdr.style.top=solid?'0px':rib.offsetHeight+'px'}
+addEventListener('scroll',hdrPos,{passive:true});addEventListener('resize',hdrPos);hdrPos();
+const t=document.querySelector('.menu-toggle'),m=document.getElementById('menu');
+t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');t.setAttribute('aria-expanded',false)}));
+/* hero slides */
+const slides=[...document.querySelectorAll('.slides div')],caps=["Pipeline installation","Bulk earthworks","Completed facility, aerial view","Road works at night"];
+const dots=document.querySelector('.dots');let cur=0,timer;
+slides.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Photo '+(i+1)+': '+caps[i]);b.onclick=()=>{show(i);restart()};dots.appendChild(b)});
+function show(i){slides[cur].classList.remove('on');dots.children[cur].classList.remove('on');cur=i;slides[i].classList.add('on');dots.children[i].classList.add('on');document.getElementById('capText').textContent=caps[i]}
+function restart(){clearInterval(timer);if(!reduce)timer=setInterval(()=>show((cur+1)%slides.length),6000)}
+show(0);restart();
+/* count-up */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count,dec=+(el.dataset.dec||0),p=el.dataset.prefix||'',s=el.dataset.suffix||'';
+  if(reduce){el.textContent=p+end.toFixed(dec)+s;io.unobserve(el);return}
+  const t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/1400),v=end*(1-Math.pow(1-k,3));el.textContent=p+v.toFixed(dec)+s;if(k<1)requestAnimationFrame(f)})(t0);io.unobserve(el)}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>io.observe(el));
+/* gallery */
+const photos=[
+ ["New-Project-20.png","Large-diameter pipeline","water",1],["New-Project-24.png","Reservoir wall formwork","concrete",0],["New-Project-21.png","Road layer works","roads",0],
+ ["New-Project-17.png","Pipe laying in trench","water",0],["New-Project-26.png","Pedestrian bridge","concrete",1],["New-Project-18.png","Stormwater channel","roads",0],
+ ["New-Project-2-3.png","Bulk earthworks","earth",0],["New-Project-27.png","Manhole construction","water",0],["New-Project-28.png","Concrete structure","concrete",0],
+ ["New-Project-1-4.jpg","Lined basin excavation","earth",0],["New-Project-19.png","Completed site, aerial","concrete",0],["New-Project-25.png","Service trench crew","water",0]
+];
+const g=document.getElementById('gallery');
+g.innerHTML=photos.map(([f,c,cat,big])=>`<button type="button" class="${big?'big':''}" data-cat="${cat}" data-src="${U+f}" data-cap="${c}"><img src="${U+f}" alt="${c}" loading="lazy"><span class="cap">${c}</span></button>`).join('');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  g.querySelectorAll('button').forEach(p=>p.hidden=!(b.dataset.f==='all'||p.dataset.cat===b.dataset.f));
+}));
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');let lastFocus;
+g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lastFocus=b;lbImg.src=b.dataset.src;lbImg.alt=b.dataset.cap;lbCap.textContent=b.dataset.cap;lb.classList.add('open');document.getElementById('lbClose').focus()});
+function closeLb(){lb.classList.remove('open');lastFocus&&lastFocus.focus()}
+document.getElementById('lbClose').onclick=closeLb;lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeLb()});
+/* testimonials */
+const Q=[["King Civil was appointed by Johannesburg Water to construct the Diepsloot Reservoir. From the onset, they conducted themselves very professionally and actively worked with the client in order to resolve current and possible issues timeously.","SMEC, Function Manager"],
+["King Civil performance both technically and administratively was professional and the works were completed without any contractual issues or unreasonable claims. We would unconditionally recommend King Civil for future works of this nature.","Ms M Padayachee-Saman, MPA Consulting Engineers"],
+["King Civil is a reliable contractor that can highly be recommended to implement projects in the civil engineering built environment industry.","Barend Venter, Endecon"],
+["Thank you for a project well done! Thank you for your commitments and efforts throughout the project.","André du Plessis, Jeffares & Green"]];
+let qi=0;function q(i){qi=(i+Q.length)%Q.length;document.getElementById('qText').textContent='“'+Q[qi][0]+'”';document.getElementById('qBy').textContent=Q[qi][1]}
+q(0);document.getElementById('qPrev').onclick=()=>q(qi-1);document.getElementById('qNext').onclick=()=>q(qi+1);
+document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();document.querySelector('.sent').style.display='block'});
+</script>
+</body>
+</html>
