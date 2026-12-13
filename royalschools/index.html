@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Schools | Affordable private schools in Pretoria, Johannesburg and Cape Town</title>
+<meta name="description" content="Five Royal Schools campuses offering affordable private education from Grade RRR to Grade 12. Find the right campus for your child and apply online.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0f7c86;--teal-d:#095a62;--navy:#1c2c5b;--red:#d7262e;--sun:#f6c343;--tint:#e8f4f4;--ink:#1b2433;--muted:#566173;--line:#d6e2e4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Atkinson Hyperlegible",Arial,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:#fff}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:"Lexend",Arial,sans-serif;line-height:1.08;margin:0;color:var(--navy)}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700;letter-spacing:-.01em}
+h3{font-size:21px;font-weight:600}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.concept{background:var(--navy);color:#fff;font-size:14px;text-align:center;padding:6px 12px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:"Lexend",Arial,sans-serif;font-weight:600;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:999px;background:var(--red);color:#fff;border:0;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:#fff;color:var(--navy)}
+.btn.line{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+
+header.top{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:18px}
+.logo img{height:50px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:16px;font-weight:700}
+nav a{text-decoration:none}
+nav a:hover{color:var(--teal)}
+.menu-toggle{display:none;font:inherit;font-size:15px;background:none;border:2px solid var(--navy);border-radius:999px;padding:7px 14px;color:var(--navy)}
+
+/* countdown notice */
+.notice{background:var(--sun);color:var(--navy)}
+.notice .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding:12px 0;font-size:16px}
+.cd{display:flex;gap:8px;font-family:"Lexend",sans-serif;font-weight:700}
+.cd span{background:var(--navy);color:#fff;border-radius:8px;padding:4px 10px;min-width:54px;text-align:center;font-size:15px}
+.cd small{display:block;font-weight:400;font-size:11px;opacity:.8}
+
+/* hero: big real photo with floating photo cards + finder */
+.hero{position:relative;overflow:hidden;background:var(--teal);color:#fff}
+.hero-bg{position:absolute;inset:0;background:url("https://www.royalschools.co.za/images/gallery/large/princess-park-play-ground-6.jpg") center 30%/cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,90,98,.96) 0%,rgba(15,124,134,.86) 42%,rgba(15,124,134,.25) 100%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;padding:80px 0 90px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(42px,6vw,78px);font-weight:800;letter-spacing:-.02em}
+.hero .lead{font-size:20px;max-width:38ch;margin:22px 0 30px;color:#eaf7f7}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.float{position:absolute;z-index:2;border:6px solid #fff;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25);width:190px;height:140px;animation:bob 7s ease-in-out infinite}
+.float img{width:100%;height:100%;object-fit:cover}
+.f1{left:36%;bottom:-30px;transform:rotate(-5deg)}
+.f2{left:47%;top:40px;width:150px;height:120px;animation-delay:-3s;transform:rotate(4deg)}
+@keyframes bob{50%{translate:0 -10px}}
+
+.finder{background:rgba(255,255,255,.97);color:var(--ink);border-radius:24px;padding:30px;box-shadow:0 24px 60px rgba(5,50,56,.35)}
+.finder h2{font-size:26px}
+.finder>p{margin:4px 0 18px;color:var(--muted);font-size:16px}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend{font-weight:700;font-size:16px;margin-bottom:8px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{display:inline-block;padding:9px 16px;border:2px solid var(--line);border-radius:999px;font-size:16px;cursor:pointer;transition:all .15s}
+.chips label:hover{border-color:var(--teal)}
+.chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--sun);outline-offset:2px}
+.results{border-top:1px solid var(--line);padding-top:14px;min-height:110px}
+.results .empty{color:var(--muted);font-size:16px;margin:0}
+.match{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);animation:pop .35s ease}
+.match:last-child{border-bottom:0}
+.match .thumb{width:64px;height:64px;border-radius:14px;background:var(--c) center/cover}
+.match h3{font-size:18px}
+.match small{display:block;color:var(--muted);font-size:14.5px}
+.match .btn{padding:10px 16px;font-size:14.5px}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+
+section{padding:96px 0}
+
+/* photo strip: a day at Royal Schools */
+.day{padding-bottom:40px}
+.day .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.day .head p{margin:0;color:var(--muted);max-width:48ch}
+.strip{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;grid-template-rows:260px 220px;gap:14px}
+.strip figure{position:relative;margin:0;border-radius:22px;overflow:hidden}
+.strip figure:nth-child(1){grid-row:span 2}
+.strip figure:nth-child(4){grid-row:span 2}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.strip figure:hover img{transform:scale(1.05)}
+.strip figcaption{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--navy);font-family:"Lexend",sans-serif;font-weight:600;font-size:15px;padding:6px 14px;border-radius:999px}
+
+/* values */
+.values{background:var(--tint)}
+.values .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.values .pic{border-radius:28px;overflow:hidden;aspect-ratio:5/4}
+.values .pic img{width:100%;height:100%;object-fit:cover}
+.pillars{display:grid;gap:14px;margin-top:26px}
+.pillar{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;background:#fff;border-radius:18px;padding:18px}
+.pillar i{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-family:"Lexend",sans-serif;font-weight:800;font-size:20px;color:#fff}
+.pillar p{margin:4px 0 0;color:var(--muted);font-size:16px}
+
+/* campuses */
+.campus-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:22px;margin-top:40px}
+.campus{border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column;transition:transform .25s, box-shadow .25s}
+.campus:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(28,44,91,.12),0 0 0 1px var(--line)}
+.campus .pic{height:200px;background:var(--c) center/cover;position:relative}
+.campus .pic.pattern{background:var(--c);background-image:radial-gradient(circle at 20% 30%,rgba(255,255,255,.18) 0 60px,transparent 61px),radial-gradient(circle at 85% 80%,rgba(255,255,255,.12) 0 90px,transparent 91px)}
+.campus .pic span{position:absolute;left:16px;top:16px;background:rgba(255,255,255,.95);color:var(--navy);font-weight:700;font-size:14px;border-radius:999px;padding:4px 12px}
+.campus .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.campus p{margin:6px 0 14px;color:var(--muted);font-size:16px}
+.campus dl{margin:0 0 18px;font-size:16px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px}
+.campus dt{color:var(--muted)}.campus dd{margin:0}
+.campus .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.campus .links a{font-size:15px;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--tint);text-decoration:none}
+
+/* apply */
+.apply{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.apply h2{color:#fff}
+.apply::after{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:var(--teal);opacity:.45}
+.apply ol{position:relative;z-index:1;list-style:none;counter-reset:s;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.apply li{counter-increment:s;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:22px;padding:26px}
+.apply li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--sun);color:var(--navy);font-family:"Lexend",sans-serif;font-weight:800;font-size:22px;margin-bottom:16px}
+.apply h3{color:#fff}
+.apply li p{margin:8px 0 0;color:#cfd6e8}
+.apply .row{position:relative;z-index:1;display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:34px}
+.apply .note{font-size:14px;color:#aab4cf}
+
+/* banner */
+.banner{height:340px;background:url("https://www.royalschools.co.za/images/our-story.jpg") center/cover;position:relative}
+
+/* whatsapp float */
+.wa{position:fixed;right:20px;bottom:20px;z-index:40;display:flex;align-items:center;gap:10px;background:#1fa855;color:#fff;font-weight:700;text-decoration:none;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+.wa svg{width:24px;height:24px}
+
+footer.site{background:#13204a;color:#d9e0ee;font-size:16px}
+footer.site .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding:52px 0}
+footer.site h3{color:#fff;font-size:17px;margin-bottom:10px}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:6px}
+.legal{border-top:1px solid #34467a;padding:16px 0;font-size:14px;color:#aab6cf}
+
+@media (max-width:960px){
+  nav ul{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 4vw 24px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  .menu-toggle{display:block}
+  header .btn{display:none}
+  .hero .wrap,.values .grid,footer.site .wrap{grid-template-columns:minmax(0,1fr);gap:32px}
+  .hero::before{background:linear-gradient(180deg,rgba(9,90,98,.9),rgba(15,124,134,.85))}
+  .hero .wrap{padding:48px 0 56px}
+  .float{display:none}
+  .strip{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}
+  .strip figure:nth-child(1){grid-row:span 1;grid-column:span 2}
+  .strip figure:nth-child(4){grid-row:span 1}
+  .apply ol{grid-template-columns:1fr}
+  section{padding:68px 0}
+  .finder{padding:22px}
+  .wa span{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="concept">Design concept prepared by Hack IT Solutions for Royal Schools. Not the live website; bookings and forms are examples. Photos from royalschools.co.za.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="https://www.royalschools.co.za/images/logo/royal-schools-logo.webp" alt="Royal Schools"></a>
+    <nav aria-label="Main">
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#campuses">Campuses</a></li>
+        <li><a href="#life">School life</a></li>
+        <li><a href="#apply">Admissions</a></li>
+        <li><a href="#contact">Parents</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#apply">Apply for 2027</a>
+  </div>
+</header>
+
+<div class="notice" role="region" aria-label="Registration Day">
+  <div class="wrap">
+    <span><b>Registration Day, Starlight Academy:</b> 9 January 2027, 09:00 to 12:00. Booking is essential.</span>
+    <div class="cd" aria-live="off" aria-label="Time until Registration Day"><span id="cdD">--<small>days</small></span><span id="cdH">--<small>hours</small></span><span id="cdM">--<small>min</small></span></div>
+    <a href="#apply"><b>Book a slot</b></a>
+  </div>
+</div>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="hero-bg" role="img" aria-label="Royal Schools learners on the playground"></div>
+  <div class="float f1" aria-hidden="true"><img src="https://www.royalschools.co.za/images/academic/queens-academics-1.jpg" alt=""></div>
+  <div class="float f2" aria-hidden="true"><img src="https://www.royalschools.co.za/images/gallery/large/queens-private-schools-2.jpg" alt=""></div>
+  <div class="wrap">
+    <div>
+      <h1>Quality private education your family can afford.</h1>
+      <p class="lead">Five campuses in Pretoria, Johannesburg and Cape Town, from Grade RRR to matric. 33 years of Royal Schools.</p>
+      <div class="actions"><a class="btn" href="#apply">Apply for 2027</a><a class="btn alt" href="#campuses">Explore campuses</a></div>
+    </div>
+    <form class="finder" aria-labelledby="finder-title" onsubmit="return false">
+      <h2 id="finder-title">Find your child's school</h2>
+      <p>Two questions, and we'll show the campuses that fit.</p>
+      <fieldset><legend>Where do you live?</legend><div class="chips">
+        <input type="radio" name="city" id="c-pta" value="Pretoria"><label for="c-pta">Pretoria</label>
+        <input type="radio" name="city" id="c-jhb" value="Johannesburg"><label for="c-jhb">Johannesburg</label>
+        <input type="radio" name="city" id="c-cpt" value="Cape Town"><label for="c-cpt">Cape Town</label>
+      </div></fieldset>
+      <fieldset><legend>Which grade in 2027?</legend><div class="chips">
+        <input type="radio" name="grade" id="g-rrr" value="RRR"><label for="g-rrr">Grade RRR or RR</label>
+        <input type="radio" name="grade" id="g-r" value="R"><label for="g-r">Grade R</label>
+        <input type="radio" name="grade" id="g-p" value="P"><label for="g-p">Grade 1 to 7</label>
+        <input type="radio" name="grade" id="g-h" value="H"><label for="g-h">Grade 8 to 12</label>
+      </div></fieldset>
+      <div class="results" aria-live="polite"><p class="empty">Choose your area and your child's grade.</p></div>
+    </form>
+  </div>
+</section>
+
+<section class="day" id="life">
+  <div class="wrap">
+    <div class="head"><h2>A day at Royal Schools</h2><p>Learning, reading, maths and plenty of time to play. These are our learners at Princess Park and Queens Private.</p></div>
+    <div class="strip">
+      <figure><img src="https://www.royalschools.co.za/images/gallery/large/princess-park-class.jpg" alt="Teacher helping a young learner in class" loading="lazy"><figcaption>Learning together</figcaption></figure>
+      <figure><img src="https://www.royalschools.co.za/images/academic/queens-academics-1.jpg" alt="Learners working with number blocks" loading="lazy"><figcaption>Maths</figcaption></figure>
+      <figure><img src="https://www.royalschools.co.za/images/gallery/large/queens-private-schools-2.jpg" alt="Learner reading with a teacher" loading="lazy"><figcaption>Reading</figcaption></figure>
+      <figure><img src="https://www.royalschools.co.za/images/gallery/large/princess-park-play-ground-5.jpg" alt="Learners on the playground" loading="lazy"><figcaption>Break time</figcaption></figure>
+      <figure><img src="https://www.royalschools.co.za/images/gallery/large/queens-private-schools-1.jpg" alt="Smiling learners" loading="lazy"><figcaption>Friends</figcaption></figure>
+      <figure><img src="https://www.royalschools.co.za/images/academic/queens-academics-2.jpg" alt="Learner writing in her book" loading="lazy"><figcaption>Focus</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="values" id="about">
+  <div class="wrap grid">
+    <div class="pic"><img src="https://www.royalschools.co.za/images/gallery/large/princess-park-1.jpg" alt="Teacher with a class of learners" loading="lazy"></div>
+    <div>
+      <h2>A balanced education, at a fee families can plan for</h2>
+      <p>Since our first campus opened in Pretoria in 1993, Royal Schools has believed quality private education should be affordable.</p>
+      <div class="pillars">
+        <div class="pillar"><i style="background:var(--teal)">A</i><div><h3>Academics</h3><p>From Grade RRR to matric, with matric results published every year.</p></div></div>
+        <div class="pillar"><i style="background:var(--red)">S</i><div><h3>Sport</h3><p>Part of every learner's school week, not an extra.</p></div></div>
+        <div class="pillar"><i style="background:var(--navy)">C</i><div><h3>Culture</h3><p>Activities and events that build confidence.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="campuses">
+  <div class="wrap">
+    <h2>Five campuses, one standard</h2>
+    <div class="campus-list" id="campus-list"></div>
+  </div>
+</section>
+
+<div class="banner" role="img" aria-label="Royal Schools learners in uniform"></div>
+
+<section class="apply" id="apply">
+  <div class="wrap">
+    <h2>Applying for 2027 takes three steps</h2>
+    <ol>
+      <li><h3>Book a registration slot</h3><p>Choose your campus and a time. Confirmation comes by email and SMS.</p></li>
+      <li><h3>Upload your documents</h3><p>Birth certificate, latest report and parent ID, straight from your phone. No printing.</p></li>
+      <li><h3>Get your answer</h3><p>Admissions confirms your child's place and sends the fee structure and next steps.</p></li>
+    </ol>
+    <div class="row"><a class="btn" href="#top">Start an application</a><a class="btn alt" href="#apply">Download the application pack</a><span class="note">Example flow. Steps and documents would follow Royal Schools' own process.</span></div>
+  </div>
+</section>
+</main>
+
+<a class="wa" href="#contact" aria-label="Chat to admissions on WhatsApp"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.5-4.1-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.2.3-.1.5.1.2.6 1.1 1.4 1.7 1 .9 1.8 1.1 2 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.3z"/></svg><span>Chat to admissions</span></a>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div><h3>Royal Schools</h3><p>Head office: <a href="tel:+27123241069">012 324 1069</a><br><a href="mailto:info@royalschools.co.za">info@royalschools.co.za</a></p></div>
+    <div><h3>Parents</h3><ul><li><a href="https://www.royalschools.co.za/" rel="noopener">Parent portal</a></li><li><a href="#apply">Fee structure</a></li><li><a href="#apply">Application pack</a></li></ul></div>
+    <div><h3>About</h3><ul><li><a href="#about">Our story</a></li><li><a href="#about">Matric results</a></li><li><a href="#about">Vacancies</a></li></ul></div>
+  </div>
+  <div class="wrap legal">© Royal Schools · Concept by Hack IT Solutions</div>
+</footer>
+
+<script>
+const P="https://www.royalschools.co.za/images/";
+const campuses=[
+ {name:"Princess Park",city:"Pretoria",opened:1993,from:"R",phone:"012 324 1069",email:"princesspark.admissions@royalschools.co.za",c:"#1c2c5b",img:"gallery/large/princess-park-play-ground-6.jpg",about:"Our first campus. Grade R to Grade 12."},
+ {name:"Queens Private",city:"Pretoria",opened:2009,from:"R",phone:"012 327 6714",email:"queens.admissions@royalschools.co.za",c:"#d7262e",img:"gallery/large/queens-private-schools-9.jpg",about:"Our second Pretoria campus. Grade R to Grade 12."},
+ {name:"Alberton",city:"Johannesburg",opened:2016,from:"RRR",phone:"011 100 5840",email:"alberton.admissions@royalschools.co.za",c:"#1e7a3c",tour:"alberton-school-virtual-tour.html",about:"From Grade RRR (age 3) to Grade 12."},
+ {name:"Sky City",city:"Johannesburg",opened:2018,from:"RRR",phone:"010 001 8984",email:"skycity.admissions@royalschools.co.za",c:"#0f7c86",tour:"sky-city-school-virtual-tour.html",about:"From Grade RRR (age 3) to Grade 12."},
+ {name:"Starlight Academy",city:"Cape Town",opened:2018,from:"R",phone:"021 697 7020",email:"starlight.admissions@royalschools.co.za",c:"#1c2c5b",about:"Grade R to Grade 12."}
+];
+document.getElementById('campus-list').innerHTML=campuses.map(s=>`<article class="campus">
+  <div class="pic ${s.img?'':'pattern'}" style="--c:${s.img?`url(${P+s.img})`:s.c}"><span>${s.city}</span></div>
+  <div class="body"><h3>Royal School ${s.name}</h3><p>${s.about}</p>
+  <dl><dt>Opened</dt><dd>${s.opened}</dd><dt>Phone</dt><dd><a href="tel:${s.phone.replace(/\s/g,'')}">${s.phone}</a></dd></dl>
+  <div class="links"><a href="#apply">Book a visit</a>${s.tour?`<a href="https://www.royalschools.co.za/${s.tour}" rel="noopener">Virtual tour</a>`:''}<a href="mailto:${s.email}">Email admissions</a></div></div></article>`).join('');
+const res=document.querySelector('.results');
+function update(){
+  const city=document.querySelector('input[name=city]:checked')?.value,g=document.querySelector('input[name=grade]:checked')?.value;
+  if(!city||!g)return;
+  const m=campuses.filter(s=>s.city===city&&(g!=='RRR'||s.from==='RRR'));
+  if(!m.length){res.innerHTML=`<p class="empty">No ${city} campus takes Grade RRR or RR yet. Grade R is available at our ${city} campus, or call <a href="tel:+27123241069">012 324 1069</a>.</p>`;return}
+  res.innerHTML=m.map(s=>`<div class="match"><div class="thumb" style="--c:${s.img?`url(${P+s.img})`:s.c}"></div><div><h3>Royal School ${s.name}</h3><small>${s.about} Phone ${s.phone}</small></div><a class="btn" href="#apply">Book</a></div>`).join('');
+}
+document.querySelectorAll('.finder input').forEach(i=>i.addEventListener('change',update));
+/* countdown to 9 Jan 2027 09:00 SAST */
+const target=new Date('2027-01-09T09:00:00+02:00');
+function tick(){let s=Math.max(0,(target-new Date())/1000);const d=Math.floor(s/86400);s-=d*86400;const h=Math.floor(s/3600);s-=h*3600;const m=Math.floor(s/60);
+  document.getElementById('cdD').firstChild.nodeValue=d;document.getElementById('cdH').firstChild.nodeValue=h;document.getElementById('cdM').firstChild.nodeValue=m;}
+tick();setInterval(tick,30000);
+const t=document.querySelector('.menu-toggle'),mn=document.getElementById('menu');
+t.addEventListener('click',()=>{const o=mn.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.remove('open');t.setAttribute('aria-expanded',false)}));
+</script>
+</body>
+</html>

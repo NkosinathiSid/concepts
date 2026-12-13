@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Royal Schools: website review and concept | Hack IT Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;750&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14181f;--muted:#5d6673;--line:#dfe3e8;--bg:#ffffff;--soft:#f3f5f8;--bad:#b42318;--good:#1e6b3a;--accent:#0f7c86}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Public Sans",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1100px,92vw);margin:0 auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px;color:var(--muted)}
+header b{color:var(--ink)}
+.intro{padding:72px 0 40px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.08;margin:0 0 18px;font-weight:750;letter-spacing:-.02em;max-width:20ch}
+.intro p{max-width:62ch;color:var(--muted);margin:0 0 26px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:4px}
+.issues{list-style:none;margin:0 auto;padding:0}
+.issue{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;padding:48px 0;border-top:1px solid var(--line);align-items:start}
+.issue figure{margin:0}
+.issue img{width:100%;max-height:440px;object-fit:cover;object-position:top;display:block;border:1px solid var(--line);border-radius:4px}
+.issue figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.issue h2{font-size:26px;line-height:1.2;margin:0 0 14px;font-weight:750}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:3px;margin-bottom:12px}
+.tag.now{background:#fdecea;color:var(--bad)}
+.fix{margin-top:18px;padding:16px 18px;background:var(--soft);border-left:4px solid var(--good)}
+.fix b{color:var(--good)}
+.issue p{margin:0}
+.noshot{background:var(--soft);border:1px dashed #b9c1cb;border-radius:4px;padding:28px;font-size:16px;color:var(--muted)}
+.noshot code{display:block;margin-top:10px;font-size:15px;color:var(--bad);word-break:break-all}
+.plan{background:var(--soft);padding:64px 0;margin-top:24px}
+.plan h2{font-size:32px;margin:0 0 24px}
+.plan ol{margin:0;padding-left:22px;max-width:70ch}
+.plan li{margin-bottom:12px}
+.plan .btn{margin-top:20px}
+footer{padding:28px 0;font-size:15px;color:var(--muted)}
+@media (max-width:860px){.issue{grid-template-columns:1fr;gap:20px}.intro{padding:48px 0 24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span>Prepared for <b>Royal Schools</b></span><span><b>Hack IT Solutions</b></span></div></header>
+<main>
+<section class="intro wrap">
+<h1>Parents are choosing schools for 2027 right now</h1>
+<p>Royal Schools has five campuses, 33 years of history and an online parent portal, so the website already does a lot. But on screen it looks crowded and dated, and some pages work against you on Google. Below is what we found on 13 December 2026, and how the concept fixes each point.</p>
+<a class="btn" href="index.html">Open the concept site</a>
+</section>
+<ol class="issues wrap">
+<li class="issue">
+<figure><img src="img/before-home.jpg" alt="Royal Schools homepage with overlapping menus" loading="lazy"><figcaption>Homepage, desktop (800 px window).</figcaption></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Two menus stacked on top of the banner</h2>
+<p>The homepage has a top menu and a second menu that wraps onto two lines. The second menu sits on top of the Registration Day banner, so its words (Preschools, Primary Schools, Contact) overlap the artwork and are hard to read or click.</p>
+<div class="fix"><b>In the concept:</b> one clear menu, with the Registration Day notice in its own bar above the page.</div>
+</div>
+</li>
+<li class="issue">
+<figure><img src="img/before-queens.jpg" alt="Queens Private page with text over a photo and overlapping menu" loading="lazy"><figcaption>Queens Private campus page.</figcaption></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Campus pages are hard to read</h2>
+<p>On the Queens Private page the title, the menu and the paragraph all overlap a busy photo of learners, and the Apply Online button sits on top of the text.</p>
+<div class="fix"><b>In the concept:</b> a clean page per campus with the same layout: grades, phone, admissions email and a "Book a visit" button.</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">Page title Google shows for the Queens Private page:<code>Cheap Private High School Pretoria, Chrsitian Private Schools - Queen Park Royal Schools</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Google shows &quot;Cheap&quot; and a typo</h2>
+<p>The title that appears in Google results calls the school "Cheap", misspells "Christian" and calls the campus "Queen Park". The page code also carries 60+ stuffed keywords, an old trick Google ignores.</p>
+<div class="fix"><b>In the concept:</b> a clear title for each campus, for example "Royal School Queens Private | Grade R to 12 | Pretoria", and "affordable" instead of "cheap".</div>
+</div>
+</li>
+<li class="issue">
+<figure><div class="noshot">What a parent has to do today to find the right campus:<code>Read 5 campus cards → open each school → check grades → find the right phone number</code></div></figure>
+<div>
+<span class="tag now">On the current site</span>
+<h2>Parents have to work out which campus fits</h2>
+<p>Alberton and Sky City take children from age 3 (Grade RRR), while the other campuses start at Grade R. Parents only discover this by reading each campus card.</p>
+<div class="fix"><b>In the concept:</b> a two-question campus finder on the homepage: choose your area and your child's grade, and the right campuses appear with a booking button.</div>
+</div>
+</li>
+</ol>
+<section class="plan"><div class="wrap">
+<h2>What the new site would include</h2>
+<ol><li>A homepage built around the campus finder and the current admissions dates.</li><li>A page per campus with grades, photos, matric results, phone and admissions email.</li><li>Online applications where parents upload documents from their phone, so admissions offices stop chasing paperwork.</li><li>Proper Google titles and descriptions for every campus.</li><li>News, events and term dates that each campus can update itself, with links to the existing parent portal.</li></ol>
+<a class="btn" href="index.html">Open the concept site</a>
+</div></section>
+</main>
+<footer><div class="wrap">Screenshots taken on 13 December 2026 from royalschools.co.za. Prepared by Nkosinathi Sidogi, Hack IT Solutions · nkosinathi@hackitsolutions.co.za · hackitsolutions.co.za</div></footer>
+</body>
+</html>
