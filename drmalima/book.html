@@ -5,24 +5,24 @@
 <title>Book a visit | Dr T.V. Malima concept</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css"></head><body>
+<link rel="stylesheet" href="site.css?v=3"></head><body>
 <div class="note">Concept demo by Hack IT Solutions. Not an official website. Bookings here are not sent to anyone.</div>
 <nav id="nav"><div class="in"><b><a href="index.html" style="text-decoration:none;padding:0;font-weight:800">Dr T.V. Malima</a></b><button id="mb" type="button" aria-expanded="false" aria-controls="links">Menu</button><div class="links" id="links"><a href="care.html">Care</a><a href="doctor.html">The doctor</a><a href="practice.html">The practice</a><a href="visit.html">Your visit</a><a class="btn fill" href="book.html" aria-current="page">Book a visit</a></div></div></nav>
 <main>
-<section class="book" id="book"><div class="in"><div class="t"><h1 style="font-size:clamp(36px,4.6vw,54px)">Book your visit in a minute</h1><p>Choose a day and tell us how to reach you. You do not need to say why you are coming.</p>
-<ol><li>Send your request</li><li>Reception checks the diary</li><li>You get a message with your time</li></ol>
-<p><b>Emergency?</b> Do not book here. Call 112 from a cellphone or 10177 for an ambulance.</p></div>
-<div><form id="f" novalidate>
-<fieldset><legend>Which day suits you?</legend><div class="days" id="days"></div></fieldset>
-<fieldset><legend>What time of day?</legend><div class="two"><label class="opt"><input type="radio" name="part" value="Morning" id="am" checked><span>Morning</span></label><label class="opt"><input type="radio" name="part" value="Afternoon" id="pm"><span>Afternoon</span></label></div></fieldset>
+<section class="book" id="book"><div class="in"><div class="t"><h1 style="font-size:clamp(36px,4.6vw,54px)">Book your visit</h1><p>Pick an open time. You will see your number for that day before you book.</p><ol><li>Choose a day and time</li><li>See your number in the queue</li><li>Get the details on WhatsApp or SMS</li></ol><p><b>Emergency?</b> Do not book here. Call 112 from a cellphone or 10177 for an ambulance.</p></div><div><form id="f" data-kind="" novalidate><div><label class="f" for="kind">What do you need?</label><select class="txt" id="kind"><option value="consult">I am not sure what is wrong</option><option value="everyday">Everyday illness</option><option value="child">Baby and child</option><option value="pressure">Blood pressure and sugar</option><option value="eye">Eye check</option><option value="tooth">Tooth and mouth</option><option value="women">Women's health</option><option value="checkup">Check-ups and sick notes</option></select></div>
+<fieldset><legend>Choose a day</legend><div class="days" id="days"></div></fieldset>
+<fieldset><legend>Choose a time</legend><div class="slots" id="slots"></div><p class="cap" style="margin-top:10px">Crossed-out times are taken. Sample times for this demo.</p></fieldset>
+<p class="q" id="q" aria-live="polite"></p>
 <div><label class="f" for="nm">Name and surname</label><input class="txt" id="nm" autocomplete="name" maxlength="60"></div>
 <div><label class="f" for="cell">Cellphone number</label><input class="txt" id="cell" inputmode="tel" autocomplete="tel" maxlength="16" placeholder="10 digits, starting with 0"></div>
-<label class="ok"><input type="checkbox" id="ok"><span>The practice may use my name and number to arrange this visit.</span></label>
-<p class="err" id="err" role="alert"></p>
-<button class="btn hot">Send request</button></form>
-<div class="done" id="done" hidden tabindex="-1"><h3>Request sent (demo)</h3><p id="sum"></p><p>On the real site, reception would now confirm your time by message.</p><div class="act"><a class="btn fill" href="reception.html">See what reception sees</a><button class="btn" id="again" type="button">Make another request</button></div></div></div>
-</div></section>
+<fieldset><legend>Send my details by</legend><div class="three"><label class="opt"><input type="radio" name="by" id="by0" value="WhatsApp" checked><span>WhatsApp</span></label><label class="opt"><input type="radio" name="by" id="by1" value="SMS"><span>SMS</span></label><label class="opt"><input type="radio" name="by" id="by2" value="Both"><span>Both</span></label></div></fieldset>
+<label class="ok"><input type="checkbox" id="ok"><span>The practice may use these details to arrange my visit and message me about it.</span></label>
+<p class="err" id="err" role="alert"></p><button class="btn hot">Book this time</button></form>
+<div class="done" id="done" hidden tabindex="-1"><h3>Your time is booked (demo)</h3><div class="num"><b id="no"></b><span id="sum"></span></div>
+<p>This is the message you would get by <b id="via"></b>:</p><div class="msg" id="msg"></div>
+<p class="cap">The demo cannot send messages by itself. Use a button to open the message in your own app and see how it looks.</p>
+<div class="act"><a class="btn fill" id="wa" target="_blank" rel="noopener">Open in WhatsApp</a><a class="btn fill" id="sms">Open as SMS</a><a class="btn" href="reception.html">See what reception sees</a><button class="btn" id="again" type="button">Book another</button></div></div></div></div></section>
 </main>
 <div class="cloth"></div>
-<footer><div class="in"><b>Dr T.V. Malima</b><p>Stand 2425, Vondwe Matatshe, Sibasa. <a href="tel:0159636439" style="white-space:nowrap">015 963 6439</a></p><div class="fl"><a href="index.html">Home</a><a href="care.html">Care</a><a href="doctor.html">The doctor</a><a href="practice.html">The practice</a><a href="visit.html">Your visit</a><a href="book.html">Book a visit</a></div><p class="cap">Concept demo by Hack IT Solutions, awaiting the practice's approval. Stock photos from Pexels.</p></div></footer>
-<script src="site.js"></script></body></html>
+<footer><div class="in"><b>Dr T.V. Malima</b><p>Stand 2425, Vondwe Matatshe, Sibasa. <a href="tel:0159636439" style="white-space:nowrap">015 963 6439</a></p><div class="fl"><a href="index.html">Home</a><a href="care.html">Care</a><a href="doctor.html">The doctor</a><a href="practice.html">The practice</a><a href="visit.html">Your visit</a><a href="book.html">Book a visit</a></div><p class="cap">Concept demo by Hack IT Solutions, awaiting the practice's approval. Stock photos from Pexels and Unsplash.</p></div></footer>
+<script src="site.js?v=3"></script></body></html>
